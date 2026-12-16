@@ -63,7 +63,7 @@ Visit `http://127.0.0.1:5000`.
 
 ## Notes on the live data
 
-`yfinance` needs outbound internet access to Yahoo Finance. Beta, P/E,
+`finance` needs outbound internet access to Yahoo Finance. Beta, P/E,
 and dividend yield are seeded from a static per-stock baseline table
 (`nifty50_data.py`) since pulling `.info` live for 50 tickers on every
 request is slow and rate-limit prone — market cap and moving averages
